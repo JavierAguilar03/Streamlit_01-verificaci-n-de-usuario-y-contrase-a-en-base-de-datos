@@ -1,0 +1,43 @@
+# Entorno virtual
+venv/
+.env/
+.env.bak/
+
+# Compilados y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de pruebas y resultados temporales
+.pytest_cache/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+
+# Configuración local
+*.sqlite3
+*.db
+*.cfg
+*.ini
+*.env
+
+# Archivos generados por IDEs
+.vscode/
+.idea/
+*.iml
+
+# Dependencias instaladas
+*.egg-info/
+dist/
+build/
+
+# Archivos binarios o de captura
+captura_*.png
+captura_*.jpg
+captura_*.jpeg
+
+# Archivos específicos del proyecto
+requirements.txt
